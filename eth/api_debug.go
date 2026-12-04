@@ -33,17 +33,17 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/internal/ethapi"
-	"github.com/luxfi/evmgpu/rpc"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
-	"github.com/luxfi/geth/trie"
-	log "github.com/luxfi/log"
+	"lux.network/crypto"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/internal/ethapi"
+	"lux.network/evmgpu/rpc"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
+	"lux.network/geth/trie"
+	log "lux.network/log"
 )
 
 // DebugAPI is the collection of Ethereum full node APIs for debugging the

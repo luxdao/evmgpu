@@ -29,15 +29,15 @@
 package miner
 
 import (
-	"github.com/luxfi/evmgpu/consensus"
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/core/txpool"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/event"
-	"github.com/luxfi/timer/mockable"
+	"lux.network/evmgpu/consensus"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/core/txpool"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/event"
+	"lux.network/timer/mockable"
 )
 
 // Backend wraps all methods required for mining.

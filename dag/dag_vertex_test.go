@@ -8,10 +8,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/consensus/core/choices"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/ids"
+	"lux.network/consensus/core/choices"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/ids"
 )
 
 func testTx(nonce uint64, to common.Address) *types.Transaction {

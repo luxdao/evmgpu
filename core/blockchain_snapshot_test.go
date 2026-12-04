@@ -39,15 +39,15 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/evmgpu/consensus"
-	"github.com/luxfi/evmgpu/consensus/dummy"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/plugin/evm/upgrade/legacy"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/ethdb"
+	"lux.network/evmgpu/consensus"
+	"lux.network/evmgpu/consensus/dummy"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/plugin/evm/upgrade/legacy"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	"lux.network/geth/ethdb"
 )
 
 // snapshotTestBasic wraps the common testing fields in the snapshot tests.

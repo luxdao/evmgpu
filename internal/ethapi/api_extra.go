@@ -9,15 +9,15 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/rpc"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/rpc"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
 )
 
 func (s *BlockChainAPI) GetChainConfig(ctx context.Context) *params.ChainConfigWithUpgradesJSON {

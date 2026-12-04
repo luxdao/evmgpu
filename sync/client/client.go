@@ -11,22 +11,22 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 
-	"github.com/luxfi/evmgpu/sync/client/stats"
+	"lux.network/evmgpu/sync/client/stats"
 
-	"github.com/luxfi/consensus/version"
+	"lux.network/consensus/version"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/network"
-	"github.com/luxfi/evmgpu/plugin/evm/message"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
-	ethparams "github.com/luxfi/geth/params"
-	"github.com/luxfi/geth/trie"
-	log "github.com/luxfi/log"
+	"lux.network/crypto"
+	"lux.network/evmgpu/network"
+	"lux.network/evmgpu/plugin/evm/message"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
+	ethparams "lux.network/geth/params"
+	"lux.network/geth/trie"
+	log "lux.network/log"
 )
 
 const (

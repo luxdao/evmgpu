@@ -9,17 +9,17 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/database"
-	validators "github.com/luxfi/evmgpu/plugin/evm/validators/state"
-	stateinterfaces "github.com/luxfi/evmgpu/plugin/evm/validators/state/interfaces"
-	"github.com/luxfi/evmgpu/plugin/evm/validators/uptime"
-	uptimeinterfaces "github.com/luxfi/evmgpu/plugin/evm/validators/uptime/interfaces"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/runtime"
-	"github.com/luxfi/timer/mockable"
-	luxvalidators "github.com/luxfi/validators"
+	"lux.network/database"
+	validators "lux.network/evmgpu/plugin/evm/validators/state"
+	stateinterfaces "lux.network/evmgpu/plugin/evm/validators/state/interfaces"
+	"lux.network/evmgpu/plugin/evm/validators/uptime"
+	uptimeinterfaces "lux.network/evmgpu/plugin/evm/validators/uptime/interfaces"
+	"lux.network/ids"
+	"lux.network/runtime"
+	"lux.network/timer/mockable"
+	luxvalidators "lux.network/validators"
 
-	log "github.com/luxfi/log"
+	log "lux.network/log"
 )
 
 const (

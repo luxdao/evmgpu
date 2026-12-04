@@ -6,19 +6,19 @@ package rewardmanager
 import (
 	"testing"
 
-	"github.com/luxfi/geth/common"
-	ethtypes "github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/geth/common"
+	ethtypes "lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/mock/gomock"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/precompile/allowlist/allowlisttest"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/evmgpu/precompile/precompiletest"
-	"github.com/luxfi/evmgpu/precompile/testutils"
+	"lux.network/constants"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/precompile/allowlist/allowlisttest"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/precompile/precompiletest"
+	"lux.network/evmgpu/precompile/testutils"
 )
 
 var (

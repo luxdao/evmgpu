@@ -32,9 +32,9 @@ import (
 	"math/big"
 
 	lru "github.com/hashicorp/golang-lru"
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/rpc"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/rpc"
+	"lux.network/geth/core/types"
 )
 
 // additional slots in the header cache to allow processing queries

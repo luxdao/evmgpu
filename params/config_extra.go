@@ -9,13 +9,13 @@ import (
 	"math/big"
 	"sync"
 
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/precompile/modules"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
-	ethparams "github.com/luxfi/geth/params"
-	"github.com/luxfi/upgrade"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/precompile/modules"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
+	ethparams "lux.network/geth/params"
+	"lux.network/upgrade"
 )
 
 const (

@@ -8,73 +8,73 @@ package registry
 // with the registry.
 import (
 	// Chain-integrated precompiles (stay in evm)
-	_ "github.com/luxfi/evmgpu/precompile/contracts/deployerallowlist"
-	_ "github.com/luxfi/evmgpu/precompile/contracts/feemanager"
-	_ "github.com/luxfi/evmgpu/precompile/contracts/nativeminter"
-	_ "github.com/luxfi/evmgpu/precompile/contracts/rewardmanager"
-	_ "github.com/luxfi/evmgpu/precompile/contracts/txallowlist"
-	_ "github.com/luxfi/evmgpu/precompile/contracts/warp"
+	_ "lux.network/evmgpu/precompile/contracts/deployerallowlist"
+	_ "lux.network/evmgpu/precompile/contracts/feemanager"
+	_ "lux.network/evmgpu/precompile/contracts/nativeminter"
+	_ "lux.network/evmgpu/precompile/contracts/rewardmanager"
+	_ "lux.network/evmgpu/precompile/contracts/txallowlist"
+	_ "lux.network/evmgpu/precompile/contracts/warp"
 
 	// ============================================
 	// Post-Quantum Cryptography (0x0600-0x06FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/mldsa"  // ML-DSA signature verification (FIPS 204)
-	_ "github.com/luxfi/precompile/mlkem"  // ML-KEM key encapsulation (FIPS 203)
-	_ "github.com/luxfi/precompile/slhdsa" // SLH-DSA stateless hash signatures (FIPS 205)
+	_ "lux.network/precompile/mldsa"  // ML-DSA signature verification (FIPS 204)
+	_ "lux.network/precompile/mlkem"  // ML-KEM key encapsulation (FIPS 203)
+	_ "lux.network/precompile/slhdsa" // SLH-DSA stateless hash signatures (FIPS 205)
 
 	// ============================================
 	// Privacy/Encryption (0x0700-0x07FF)
 	// ============================================
 	// REMOVED: ecies -- secret keys in calldata are public on-chain
-	_ "github.com/luxfi/precompile/fhe"  // Fully Homomorphic Encryption
-	_ "github.com/luxfi/precompile/hpke" // HPKE seal (public-key encrypt only)
-	_ "github.com/luxfi/precompile/ring" // Ring signature verify only
+	_ "lux.network/precompile/fhe"  // Fully Homomorphic Encryption
+	_ "lux.network/precompile/hpke" // HPKE seal (public-key encrypt only)
+	_ "lux.network/precompile/ring" // Ring signature verify only
 
 	// ============================================
 	// Threshold Signatures (0x0800-0x08FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/cggmp21" // CGGMP21 threshold ECDSA
-	_ "github.com/luxfi/precompile/corona"  // 0x012206 Corona (Ring-LWE threshold, FIPS-equivalent)
-	_ "github.com/luxfi/precompile/frost"   // FROST threshold Schnorr
-	_ "github.com/luxfi/precompile/pulsar"  // 0x012204 Pulsar (Module-LWE threshold FIPS 204)
+	_ "lux.network/precompile/cggmp21" // CGGMP21 threshold ECDSA
+	_ "lux.network/precompile/corona"  // 0x012206 Corona (Ring-LWE threshold, FIPS-equivalent)
+	_ "lux.network/precompile/frost"   // FROST threshold Schnorr
+	_ "lux.network/precompile/pulsar"  // 0x012204 Pulsar (Module-LWE threshold FIPS 204)
 
 	// ============================================
 	// ZK Proofs (0x0900-0x09FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/kzg4844" // KZG commitments (EIP-4844)
-	_ "github.com/luxfi/precompile/zk"      // ZK proof verification (Groth16, PLONK, Halo2)
+	_ "lux.network/precompile/kzg4844" // KZG commitments (EIP-4844)
+	_ "lux.network/precompile/zk"      // ZK proof verification (Groth16, PLONK, Halo2)
 
 	// ============================================
 	// Curves (0x0A00-0x0AFF)
 	// ============================================
-	_ "github.com/luxfi/precompile/secp256r1" // P-256/secp256r1 verification
+	_ "lux.network/precompile/secp256r1" // P-256/secp256r1 verification
 
 	// ============================================
 	// AI Mining (0x0300-0x03FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/ai"            // AI mining rewards, TEE verification
-	_ "github.com/luxfi/precompile/inference"     // 0x0300..03 deterministic int8 inference (Tier-1)
-	_ "github.com/luxfi/precompile/modelregistry" // ModelSpec registry
+	_ "lux.network/precompile/ai"            // AI mining rewards, TEE verification
+	_ "lux.network/precompile/inference"     // 0x0300..03 deterministic int8 inference (Tier-1)
+	_ "lux.network/precompile/modelregistry" // ModelSpec registry
 
 	// ============================================
 	// DEX (LP-9xxx) - QuantumSwap Native DEX
 	// ============================================
-	_ "github.com/luxfi/precompile/dex" // Native DEX PoolManager (LP-9010)
+	_ "lux.network/precompile/dex" // Native DEX PoolManager (LP-9010)
 
 	// ============================================
 	// Graph/Query Layer (0x0500-0x05FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/graph" // GraphQL query interface
+	_ "lux.network/precompile/graph" // GraphQL query interface
 
 	// ============================================
 	// Hashing (0x0504)
 	// ============================================
-	_ "github.com/luxfi/precompile/blake3" // Blake3 hash function
+	_ "lux.network/precompile/blake3" // Blake3 hash function
 
 	// ============================================
 	// Dead Address Routing
 	// ============================================
-	_ "github.com/luxfi/precompile/dead" // Dead/burn address handlers (0x0, 0xdead)
+	_ "lux.network/precompile/dead" // Dead/burn address handlers (0x0, 0xdead)
 )
 
 // LP-ALIGNED ADDRESSING (LP-9015):
@@ -97,4 +97,4 @@ import (
 //   TELEPORT       = 0x0000...6010  // LP-6010 - Cross-chain teleportation
 //
 // Same addresses work across ALL Lux EVM chains (C-Chain, Zoo, Hanzo, SPC)
-// See github.com/luxfi/precompile/registry for canonical Go addresses
+// See lux.network/precompile/registry for canonical Go addresses

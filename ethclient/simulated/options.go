@@ -30,9 +30,9 @@ package simulated
 import (
 	"math/big"
 
-	"github.com/luxfi/evmgpu/eth/ethconfig"
-	"github.com/luxfi/evmgpu/node"
-	"github.com/luxfi/evmgpu/params"
+	"lux.network/evmgpu/eth/ethconfig"
+	"lux.network/evmgpu/node"
+	"lux.network/evmgpu/params"
 )
 
 // WithBlockGasLimit configures the simulated backend to target a specific gas limit

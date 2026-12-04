@@ -35,14 +35,14 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/consensus/dummy"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/plugin/evm/customrawdb"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/crypto"
+	"lux.network/evmgpu/consensus/dummy"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/plugin/evm/customrawdb"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
 	"github.com/stretchr/testify/require"
 )
 

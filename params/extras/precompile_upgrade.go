@@ -8,11 +8,11 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/evmgpu/precompile/modules"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/evmgpu/precompile/modules"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
+	ethparams "lux.network/geth/params"
 )
 
 var errNoKey = errors.New("PrecompileUpgrade cannot be empty")

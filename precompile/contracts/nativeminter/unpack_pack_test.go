@@ -8,11 +8,11 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/accounts/abi"
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/geth/common"
+	"lux.network/constants"
+	"lux.network/crypto"
+	"lux.network/evmgpu/accounts/abi"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/geth/common"
 	"github.com/stretchr/testify/require"
 )
 

@@ -8,10 +8,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/core/txpool"
-	log "github.com/luxfi/log"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/core/txpool"
+	log "lux.network/log"
 )
 
 const (

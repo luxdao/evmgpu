@@ -8,10 +8,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/plugin/evm/header"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/plugin/evm/header"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 var testFeeConfig = commontype.FeeConfig{

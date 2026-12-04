@@ -33,11 +33,11 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/evmgpu/core/bloombits"
-	"github.com/luxfi/evmgpu/plugin/evm/customlogs"
-	"github.com/luxfi/evmgpu/rpc"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/core/bloombits"
+	"lux.network/evmgpu/plugin/evm/customlogs"
+	"lux.network/evmgpu/rpc"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 // Filter can be used to retrieve and filter logs.

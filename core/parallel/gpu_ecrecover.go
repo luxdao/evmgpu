@@ -9,10 +9,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/log"
-	"github.com/luxfi/gpu"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/log"
+	"lux.network/gpu"
 )
 
 // SenderRecovery holds a pre-recovered transaction sender address.

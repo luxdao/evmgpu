@@ -9,9 +9,9 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/warp"
+	"lux.network/crypto/bls"
+	"lux.network/ids"
+	"lux.network/warp"
 )
 
 var (

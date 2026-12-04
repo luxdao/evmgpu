@@ -33,14 +33,14 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/geth/core/types"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/evmgpu/core"
+	"lux.network/geth/core/types"
+	ethparams "lux.network/geth/params"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/rpc"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/rpc"
+	"lux.network/geth/common"
 )
 
 func TestFeeHistory(t *testing.T) {

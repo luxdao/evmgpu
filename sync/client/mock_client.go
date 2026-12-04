@@ -8,12 +8,12 @@ import (
 	"fmt"
 	"sync/atomic"
 
-	"github.com/luxfi/evmgpu/plugin/evm/message"
-	"github.com/luxfi/evmgpu/sync/handlers"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
-	"github.com/luxfi/ids"
+	"lux.network/evmgpu/plugin/evm/message"
+	"lux.network/evmgpu/sync/handlers"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
+	"lux.network/ids"
 )
 
 var (

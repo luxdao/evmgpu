@@ -33,12 +33,12 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/tests"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/eth/tracers/logger"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/tests"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/vm"
+	"lux.network/geth/eth/tracers/logger"
 	"github.com/urfave/cli/v2"
 )
 

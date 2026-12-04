@@ -6,14 +6,14 @@ package evm
 import (
 	"context"
 
-	"github.com/luxfi/evmgpu/plugin/evm/message"
-	syncHandlers "github.com/luxfi/evmgpu/sync/handlers"
-	syncStats "github.com/luxfi/evmgpu/sync/handlers/stats"
-	"github.com/luxfi/evmgpu/warp"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/metrics"
-	"github.com/luxfi/geth/triedb"
-	"github.com/luxfi/ids"
+	"lux.network/evmgpu/plugin/evm/message"
+	syncHandlers "lux.network/evmgpu/sync/handlers"
+	syncStats "lux.network/evmgpu/sync/handlers/stats"
+	"lux.network/evmgpu/warp"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/metrics"
+	"lux.network/geth/triedb"
+	"lux.network/ids"
 )
 
 var _ message.RequestHandler = (*networkHandler)(nil)

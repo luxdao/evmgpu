@@ -10,18 +10,18 @@ import (
 	"testing"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/consensus/dummy"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/constants"
+	"lux.network/crypto"
+	"lux.network/evmgpu/consensus/dummy"
+	"lux.network/evmgpu/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
 )
 
 // The execution plane has no conformance vector.
 //
-// The corpus in luxfi/conformance covers the EVM with three vectors -- chain
+// The corpus in lux.network/conformance covers the EVM with three vectors -- chain
 // id, the genesis block, and the exact header bytes the genesis hash is taken
 // over -- plus the pure per-transaction functions: signing hash, wire bytes,
 // sender recovery, transaction-list root, intrinsic gas, contract address. Every
@@ -38,7 +38,7 @@ import (
 // receipt root. A backend that does not move state cannot produce these roots,
 // whatever receipts it hands back.
 //
-// The values are what luxfi/evm v1.104.49 produces for the identical scenario.
+// The values are what lux.network/evm v1.104.49 produces for the identical scenario.
 // They are a cross-implementation agreement, not a local snapshot -- if a change
 // here moves them, this EVM has diverged from the Go line and the question is
 // which one is right, not which constant to update.
@@ -165,7 +165,7 @@ func TestBlockExecutionMovesState(t *testing.T) {
 }
 
 // TestBlockExecutionRootsMatchGoLine pins the post-execution state root and the
-// receipt root against luxfi/evm. These are the two values no vector in the
+// receipt root against lux.network/evm. These are the two values no vector in the
 // conformance corpus records, and the only ones that catch an execution backend
 // that agrees on every transaction yet disagrees on what the block did.
 func TestBlockExecutionRootsMatchGoLine(t *testing.T) {

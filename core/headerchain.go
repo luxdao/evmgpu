@@ -34,16 +34,16 @@ import (
 	mrand "math/rand"
 	"sync/atomic"
 
-	"github.com/luxfi/evmgpu/consensus"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/plugin/evm/customtypes"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/lru"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/rlp"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/consensus"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/plugin/evm/customtypes"
+	"lux.network/geth/common"
+	"lux.network/geth/common/lru"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/rlp"
+	log "lux.network/log"
 )
 
 const (

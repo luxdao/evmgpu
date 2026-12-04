@@ -8,13 +8,13 @@ import (
 	"testing"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	ethparams "lux.network/geth/params"
 )
 
 // blockGasLimit is above the 4M floor under which ExecuteBlock refuses to go

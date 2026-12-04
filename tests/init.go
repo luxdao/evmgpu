@@ -34,9 +34,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/utils"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/utils"
 )
 
 // Forks table defines supported forks and their chain config.

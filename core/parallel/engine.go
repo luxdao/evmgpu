@@ -10,14 +10,14 @@ import (
 	"sync"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/stateless"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	ethparams "github.com/luxfi/geth/params"
-	"github.com/luxfi/geth/trie/utils"
+	"lux.network/geth/common"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/stateless"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	ethparams "lux.network/geth/params"
+	"lux.network/geth/trie/utils"
 )
 
 // Engine executes a block's transactions in parallel using Block-STM.

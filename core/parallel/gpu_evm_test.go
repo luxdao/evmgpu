@@ -10,10 +10,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	ethparams "lux.network/geth/params"
 	"github.com/stretchr/testify/require"
 )
 

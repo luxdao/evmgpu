@@ -34,26 +34,26 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/luxfi/evmgpu/consensus/dummy"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/plugin/evm/customrawdb"
-	"github.com/luxfi/evmgpu/precompile/allowlist"
-	"github.com/luxfi/evmgpu/precompile/contracts/deployerallowlist"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/trie"
-	"github.com/luxfi/geth/triedb"
-	gethpathdb "github.com/luxfi/geth/triedb/pathdb"
+	"lux.network/evmgpu/consensus/dummy"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/plugin/evm/customrawdb"
+	"lux.network/evmgpu/precompile/allowlist"
+	"lux.network/evmgpu/precompile/contracts/deployerallowlist"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/trie"
+	"lux.network/geth/triedb"
+	gethpathdb "lux.network/geth/triedb/pathdb"
 
-	// "github.com/luxfi/evmgpu/triedb/firewood"
+	// "lux.network/evmgpu/triedb/firewood"
 	"github.com/davecgh/go-spew/spew"
-	"github.com/luxfi/evmgpu/triedb/pathdb"
-	"github.com/luxfi/evmgpu/utils"
+	"lux.network/evmgpu/triedb/pathdb"
+	"lux.network/evmgpu/utils"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )
@@ -63,7 +63,7 @@ func setupGenesisBlock(db ethdb.Database, triedb *triedb.Database, genesis *Gene
 }
 
 func TestGenesisBlockForTesting(t *testing.T) {
-	// This is the hash luxfi/evm computes for the same genesis, from the same
+	// This is the hash lux.network/evm computes for the same genesis, from the same
 	// GenesisBlockForTesting body. The two agree; the older constant predates
 	// the BlobGasUsed/ExcessBlobGas roundtrip fix that keeps zero values zero
 	// rather than nil on Cancun blocks.

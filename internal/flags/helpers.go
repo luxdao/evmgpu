@@ -34,9 +34,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/luxfi/evmgpu/internal/version"
-	"github.com/luxfi/evmgpu/params"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/internal/version"
+	"lux.network/evmgpu/params"
+	log "lux.network/log"
 	"github.com/mattn/go-isatty"
 	"github.com/urfave/cli/v2"
 )

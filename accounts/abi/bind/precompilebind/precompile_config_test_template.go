@@ -15,13 +15,13 @@ package {{.Package}}
 import (
 	"testing"
 
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/evmgpu/precompile/precompiletest"
-	"github.com/luxfi/evmgpu/utils"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/precompile/precompiletest"
+	"lux.network/evmgpu/utils"
 	{{- if .Contract.AllowList}}
-	"github.com/luxfi/evmgpu/precompile/allowlist/allowlisttest"
+	"lux.network/evmgpu/precompile/allowlist/allowlisttest"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 	{{- end}}
 	"go.uber.org/mock/gomock"
 )

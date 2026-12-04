@@ -35,13 +35,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/precompile/contracts/nativeminter"
-	"github.com/luxfi/evmgpu/precompile/contracts/rewardmanager"
-	"github.com/luxfi/evmgpu/precompile/contracts/txallowlist"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/precompile/contracts/nativeminter"
+	"lux.network/evmgpu/precompile/contracts/rewardmanager"
+	"lux.network/evmgpu/precompile/contracts/txallowlist"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
+	ethparams "lux.network/geth/params"
 	"github.com/stretchr/testify/require"
 )
 

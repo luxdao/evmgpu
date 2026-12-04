@@ -8,8 +8,8 @@
 package rewardmanager
 
 import (
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/geth/common"
 )
 
 const (

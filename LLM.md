@@ -1,7 +1,7 @@
 # GPUEVM — GPU-Accelerated Parallel EVM
 
-**Module**: `github.com/luxfi/evmgpu`
-**Fork of**: `github.com/luxfi/evm`
+**Module**: `lux.network/evmgpu`
+**Fork of**: `lux.network/evm`
 **Status**: Active development
 
 ## Overview
@@ -174,9 +174,9 @@ Integration points:
 
 ## Dependencies
 
-- `github.com/luxfi/geth` -- EVM types, VM, ethdb
-- `github.com/luxfi/database` -- ZapDB with GPU cache
-- `github.com/luxfi/consensus` -- Lux consensus integration
+- `lux.network/geth` -- EVM types, VM, ethdb
+- `lux.network/database` -- ZapDB with GPU cache
+- `lux.network/consensus` -- Lux consensus integration
 - `luxcpp/gpu` -- GPU backend (Metal/CUDA/WebGPU)
 - `luxcpp/zapdb` -- C GPU hash table cache
 - `luxcpp/dex` -- DEX matching engine (for venue integration)

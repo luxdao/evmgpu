@@ -7,12 +7,12 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/luxfi/evmgpu/precompile/allowlist"
-	"github.com/luxfi/evmgpu/precompile/modules"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/evmgpu/precompile/precompiletest"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/precompile/allowlist"
+	"lux.network/evmgpu/precompile/modules"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/precompile/precompiletest"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
 	"go.uber.org/mock/gomock"
 )
 

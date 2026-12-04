@@ -4,7 +4,7 @@
 package warp
 
 import (
-	"github.com/luxfi/warp"
+	"lux.network/warp"
 )
 
 // SignerAdapter adapts a LocalSigner to the warp.Signer interface

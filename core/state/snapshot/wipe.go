@@ -31,11 +31,11 @@ import (
 	"bytes"
 	"time"
 
-	"github.com/luxfi/evmgpu/plugin/evm/customrawdb"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/plugin/evm/customrawdb"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb"
+	log "lux.network/log"
 )
 
 // WipeSnapshot starts a goroutine to iterate over the entire key-value database

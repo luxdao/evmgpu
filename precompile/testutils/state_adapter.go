@@ -5,10 +5,10 @@ package testutils
 
 import (
 	"github.com/holiman/uint256"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/tracing"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/geth/common"
+	"lux.network/geth/core/tracing"
 )
 
 // StateDBAdapter wraps *state.StateDB to implement contract.StateDB

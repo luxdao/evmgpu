@@ -7,10 +7,10 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/luxfi/evmgpu/api"
-	"github.com/luxfi/evmgpu/plugin/evm/client"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric/profiler"
+	"lux.network/evmgpu/api"
+	"lux.network/evmgpu/plugin/evm/client"
+	log "lux.network/log"
+	"lux.network/metric/profiler"
 )
 
 // Admin is the API service for admin API calls (legacy Gorilla RPC handler).

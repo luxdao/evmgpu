@@ -35,24 +35,24 @@ import (
 	"time"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/plugin/evm/customrawdb"
-	"github.com/luxfi/evmgpu/plugin/evm/customtypes"
-	"github.com/luxfi/evmgpu/plugin/evm/upgrade/legacy"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
-	ethparams "github.com/luxfi/geth/params"
-	"github.com/luxfi/geth/trie"
-	"github.com/luxfi/geth/triedb"
-	"github.com/luxfi/geth/triedb/pathdb"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/math"
+	"lux.network/crypto"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/plugin/evm/customrawdb"
+	"lux.network/evmgpu/plugin/evm/customtypes"
+	"lux.network/evmgpu/plugin/evm/upgrade/legacy"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
+	ethparams "lux.network/geth/params"
+	"lux.network/geth/trie"
+	"lux.network/geth/triedb"
+	"lux.network/geth/triedb/pathdb"
+	log "lux.network/log"
+	"lux.network/math"
 )
 
 //go:generate go run github.com/fjl/gencodec -type Genesis -field-override genesisSpecMarshaling -out gen_genesis.go
@@ -272,7 +272,7 @@ func SetupGenesisBlock(
 	// Notes on the following line:
 	// - this is needed in coreth to handle the case where existing nodes do not
 	//   have the Berlin or London forks initialized by block number on disk.
-	//   See https://github.com/luxfi/coreth/pull/667/files
+	//   See https://github.com/luxdao/coreth/pull/667/files
 	// - this is not needed in evm but it does not impact it either
 	if err := params.SetEthUpgrades(storedcfg); err != nil {
 		return genesis.Config, common.Hash{}, err

@@ -7,14 +7,14 @@ import (
 	"context"
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 
-	"github.com/luxfi/evmgpu/plugin/evm/message"
-	"github.com/luxfi/evmgpu/sync/handlers/stats"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/plugin/evm/message"
+	"lux.network/evmgpu/sync/handlers/stats"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb"
+	log "lux.network/log"
 )
 
 // CodeRequestHandler is a peer.RequestHandler for message.CodeRequest

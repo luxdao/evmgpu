@@ -43,7 +43,7 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/luxfi/evmgpu/internal/reexec"
+	"lux.network/evmgpu/internal/reexec"
 )
 
 func NewTestCmd(t *testing.T, data interface{}) *TestCmd {

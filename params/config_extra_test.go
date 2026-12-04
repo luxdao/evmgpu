@@ -7,9 +7,9 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/upgrade/upgradetest"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/utils"
+	"lux.network/upgrade/upgradetest"
 	"github.com/stretchr/testify/require"
 )
 

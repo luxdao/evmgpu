@@ -8,7 +8,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 	"golang.org/x/crypto/sha3"
 )
 

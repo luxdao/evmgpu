@@ -31,15 +31,15 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/consensus/dummy"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	ethparams "github.com/luxfi/geth/params"
-	"github.com/luxfi/geth/triedb"
+	"lux.network/crypto"
+	"lux.network/evmgpu/consensus/dummy"
+	"lux.network/evmgpu/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	ethparams "lux.network/geth/params"
+	"lux.network/geth/triedb"
 )
 
 func ExampleGenerateChain() {

@@ -33,19 +33,19 @@ import (
 	"math/big"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/consensus"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/plugin/evm/header"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/consensus/misc/eip4844"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/triedb"
+	"lux.network/constants"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/consensus"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/plugin/evm/header"
+	"lux.network/geth/common"
+	"lux.network/geth/consensus/misc/eip4844"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/triedb"
 )
 
 // BlockGen creates blocks for testing.
@@ -112,7 +112,7 @@ func (b *BlockGen) SetParentBeaconRoot(root common.Hash) {
 	b.header.ParentBeaconRoot = &root
 	blockContext := NewEVMBlockContext(b.header, b.cm, &b.header.Coinbase)
 	vmConfig := vm.Config{}
-	// TODO: StatefulPrecompileHook disabled - type not available in luxfi/geth
+	// TODO: StatefulPrecompileHook disabled - type not available in lux.network/geth
 	// vmConfig.StatefulPrecompileHook = NewStatefulPrecompileHook(b.cm.config, nil, b.cm.ConsensusContext())
 	vmenv := vm.NewEVM(blockContext, b.statedb, b.cm.config, vmConfig)
 	ProcessBeaconBlockRoot(root, vmenv, b.statedb)

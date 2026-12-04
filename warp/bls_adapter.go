@@ -4,18 +4,18 @@
 package warp
 
 import (
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/warp"
+	"lux.network/crypto/bls"
+	"lux.network/ids"
+	"lux.network/warp"
 )
 
-// LocalSigner implements signing with luxfi/crypto/bls
+// LocalSigner implements signing with lux.network/crypto/bls
 type LocalSigner struct {
 	sk *bls.SecretKey
 	pk *bls.PublicKey
 }
 
-// NewLocalSigner creates a new local signer using luxfi/crypto/bls
+// NewLocalSigner creates a new local signer using lux.network/crypto/bls
 func NewLocalSigner(sk *bls.SecretKey) *LocalSigner {
 	return &LocalSigner{
 		sk: sk,

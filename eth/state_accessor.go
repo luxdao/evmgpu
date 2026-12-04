@@ -33,17 +33,17 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/eth/tracers"
-	"github.com/luxfi/evmgpu/plugin/evm/customrawdb"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/trie"
-	"github.com/luxfi/geth/triedb"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/eth/tracers"
+	"lux.network/evmgpu/plugin/evm/customrawdb"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	"lux.network/geth/trie"
+	"lux.network/geth/triedb"
+	log "lux.network/log"
 )
 
 // noopReleaser is returned in case there is no operation expected

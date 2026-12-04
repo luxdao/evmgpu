@@ -8,10 +8,10 @@ import (
 	"math/big"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/evmgpu/precompile/modules"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/evmgpu/precompile/modules"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/geth/common"
 )
 
 var _ contract.Configurator = (*configurator)(nil)

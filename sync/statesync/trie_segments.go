@@ -10,15 +10,15 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/evmgpu/plugin/evm/customrawdb"
-	syncclient "github.com/luxfi/evmgpu/sync/client"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/trie"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/util/wrappers"
+	"lux.network/evmgpu/plugin/evm/customrawdb"
+	syncclient "lux.network/evmgpu/sync/client"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/trie"
+	log "lux.network/log"
+	"lux.network/util/wrappers"
 )
 
 var (

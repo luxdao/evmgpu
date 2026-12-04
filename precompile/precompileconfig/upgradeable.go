@@ -3,7 +3,7 @@
 
 package precompileconfig
 
-import "github.com/luxfi/evmgpu/utils"
+import "lux.network/evmgpu/utils"
 
 // Upgrade contains the timestamp for the upgrade along with
 // a boolean [Disable]. If [Disable] is set, the upgrade deactivates

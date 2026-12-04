@@ -9,10 +9,10 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
 )
 
 // AllowList is an abstraction that allows other precompiles to manage

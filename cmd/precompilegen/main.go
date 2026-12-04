@@ -36,10 +36,10 @@ import (
 
 	_ "embed"
 
-	"github.com/luxfi/evmgpu/accounts/abi/bind"
-	"github.com/luxfi/evmgpu/accounts/abi/bind/precompilebind"
-	"github.com/luxfi/evmgpu/cmd/utils"
-	"github.com/luxfi/evmgpu/internal/flags"
+	"lux.network/evmgpu/accounts/abi/bind"
+	"lux.network/evmgpu/accounts/abi/bind/precompilebind"
+	"lux.network/evmgpu/cmd/utils"
+	"lux.network/evmgpu/internal/flags"
 	"github.com/urfave/cli/v2"
 )
 

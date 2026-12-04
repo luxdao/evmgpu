@@ -13,11 +13,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/manager"
-	"github.com/luxfi/evmgpu/internal/flags"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
+	"lux.network/database"
+	"lux.network/database/manager"
+	"lux.network/evmgpu/internal/flags"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
 	"github.com/urfave/cli/v2"
 )
 

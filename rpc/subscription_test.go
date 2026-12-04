@@ -39,11 +39,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 
 	// Side effect: registration of geth extras.
-	_ "github.com/luxfi/evmgpu/plugin/evm/customtypes"
+	_ "lux.network/evmgpu/plugin/evm/customtypes"
 )
 
 func TestNewID(t *testing.T) {

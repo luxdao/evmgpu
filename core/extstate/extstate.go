@@ -2,11 +2,11 @@ package extstate
 
 import (
 	"github.com/holiman/uint256"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/geth/common"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
 )
 
 // ExtState wraps a StateDB for extended state operations

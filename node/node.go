@@ -28,8 +28,8 @@
 package node
 
 import (
-	"github.com/luxfi/evmgpu/rpc"
-	"github.com/luxfi/geth/accounts"
+	"lux.network/evmgpu/rpc"
+	"lux.network/geth/accounts"
 )
 
 // Node is a container on which services can be registered.

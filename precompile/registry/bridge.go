@@ -1,8 +1,8 @@
 // Copyright (C) 2019-2025, Lux Industries, Inc. All rights reserved.
 // See the file LICENSE for licensing terms.
 
-// Bridge between external precompile registry (github.com/luxfi/precompile/modules)
-// and the EVM's internal precompile registry (github.com/luxfi/evmgpu/precompile/modules).
+// Bridge between external precompile registry (lux.network/precompile/modules)
+// and the EVM's internal precompile registry (lux.network/evmgpu/precompile/modules).
 //
 // External precompiles register into their own registry via init() functions.
 // This bridge copies them into the EVM's registry with adapter types so the
@@ -18,19 +18,19 @@ import (
 	"github.com/holiman/uint256"
 
 	// Internal (EVM) types
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/evmgpu/precompile/modules"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/evmgpu/precompile/modules"
+	"lux.network/evmgpu/precompile/precompileconfig"
 
 	// External precompile types
-	extcontract "github.com/luxfi/precompile/contract"
-	extmodules "github.com/luxfi/precompile/modules"
-	extconfig "github.com/luxfi/precompile/precompileconfig"
+	extcontract "lux.network/precompile/contract"
+	extmodules "lux.network/precompile/modules"
+	extconfig "lux.network/precompile/precompileconfig"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/tracing"
-	ethtypes "github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/log"
+	"lux.network/geth/common"
+	"lux.network/geth/core/tracing"
+	ethtypes "lux.network/geth/core/types"
+	"lux.network/geth/log"
 )
 
 func init() {

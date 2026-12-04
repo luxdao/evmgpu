@@ -38,16 +38,16 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/evmgpu/core/state/snapshot"
-	"github.com/luxfi/evmgpu/plugin/evm/customrawdb"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/rlp"
-	"github.com/luxfi/geth/trie"
-	"github.com/luxfi/geth/triedb"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/core/state/snapshot"
+	"lux.network/evmgpu/plugin/evm/customrawdb"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/rlp"
+	"lux.network/geth/trie"
+	"lux.network/geth/triedb"
+	log "lux.network/log"
 )
 
 const (

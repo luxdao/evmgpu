@@ -6,10 +6,10 @@ package header
 import (
 	"testing"
 
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/geth/core/types"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/geth/core/types"
+	ethparams "lux.network/geth/params"
 	"github.com/stretchr/testify/require"
 )
 

@@ -32,17 +32,17 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/consensus"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/predicate"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	ethparams "github.com/luxfi/geth/params"
-	log "github.com/luxfi/log"
+	"lux.network/crypto"
+	"lux.network/evmgpu/consensus"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/predicate"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	ethparams "lux.network/geth/params"
+	log "lux.network/log"
 )
 
 // StateProcessor is a basic Processor, which takes care of transitioning
@@ -109,7 +109,7 @@ func (p *StateProcessor) Process(block *types.Block, parent *types.Header, state
 	}
 
 	// Set up initial stateful precompile hook with consensus context from blockchain
-	// TODO: StatefulPrecompileHook disabled - type not available in luxfi/geth
+	// TODO: StatefulPrecompileHook disabled - type not available in lux.network/geth
 	// cfg.StatefulPrecompileHook = NewStatefulPrecompileHookFull(p.config, nil, p.bc.ConsensusContext(), nil, predicateResults)
 	_ = predicateResults // Suppress unused warning until StatefulPrecompileHook is re-enabled
 	vmenv := vm.NewEVM(context, statedb, p.config, cfg)
@@ -138,7 +138,7 @@ func (p *StateProcessor) Process(block *types.Block, parent *types.Header, state
 			}
 			predicateStorageSlots = predicate.PreparePredicateStorageSlots(extrasRules, tx.AccessList())
 		}
-		// TODO: StatefulPrecompileHook disabled - type not available in luxfi/geth
+		// TODO: StatefulPrecompileHook disabled - type not available in lux.network/geth
 		// vmenv.Config.StatefulPrecompileHook = NewStatefulPrecompileHookFull(p.config, nil, p.bc.ConsensusContext(), predicateStorageSlots, predicateResults)
 		_ = predicateStorageSlots // Suppress unused warning until StatefulPrecompileHook is re-enabled
 
@@ -248,7 +248,7 @@ func ApplyTransactionWithResults(config *params.ChainConfig, bc ChainContext, bl
 	if bc != nil {
 		consensusCtx = bc.ConsensusContext()
 	}
-	// TODO: StatefulPrecompileHook disabled - type not available in luxfi/geth
+	// TODO: StatefulPrecompileHook disabled - type not available in lux.network/geth
 	// cfg.StatefulPrecompileHook = NewStatefulPrecompileHookFull(config, nil, consensusCtx, predicateStorageSlots, predicateResults)
 	_ = consensusCtx          // Suppress unused warning until StatefulPrecompileHook is re-enabled
 	_ = predicateStorageSlots // Suppress unused warning until StatefulPrecompileHook is re-enabled

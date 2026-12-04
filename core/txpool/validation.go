@@ -32,17 +32,17 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/crypto/kzg4844"
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/plugin/evm/vmerrors"
-	"github.com/luxfi/evmgpu/precompile/contracts/txallowlist"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	ethparams "github.com/luxfi/geth/params"
-	log "github.com/luxfi/log"
+	"lux.network/crypto/kzg4844"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/plugin/evm/vmerrors"
+	"lux.network/evmgpu/precompile/contracts/txallowlist"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	ethparams "lux.network/geth/params"
+	log "lux.network/log"
 )
 
 var (

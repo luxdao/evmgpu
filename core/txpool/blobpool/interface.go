@@ -30,11 +30,11 @@ package blobpool
 import (
 	"math/big"
 
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 // BlockChain defines the minimal set of methods needed to back a blob pool with

@@ -36,12 +36,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/event"
-	log "github.com/luxfi/log"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/event"
+	log "lux.network/log"
 )
 
 // ChainIndexerBackend defines the methods needed to process chain segments in
@@ -239,7 +239,7 @@ func (c *ChainIndexer) eventLoop(currentHeader *types.Header, events chan ChainH
 				// TODO(karalabe, zsfelfoldi): This seems a bit brittle, can we detect this case explicitly?
 
 				if rawdb.ReadCanonicalHash(c.chainDb, prevHeader.Number.Uint64()) != prevHash {
-					// FindCommonAncestor is not available in luxfi/geth rawdb
+					// FindCommonAncestor is not available in lux.network/geth rawdb
 					// For now, we trigger a reorg from the previous header height
 					// This is safe but may reindex more blocks than strictly necessary
 					c.newHead(prevHeader.Number.Uint64(), true)

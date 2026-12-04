@@ -7,8 +7,8 @@ on:
   workflow_call:
 
 env:
-  GOPRIVATE: github.com/luxfi/*
-  GONOSUMDB: github.com/luxfi/*
+  GOPRIVATE: lux.network/*
+  GONOSUMDB: lux.network/*
 
 jobs:
   create-release:
@@ -35,7 +35,7 @@ jobs:
       - name: Checkout vm dependency
         uses: actions/checkout@v6
         with:
-          repository: luxfi/vm
+          repository: lux.network/vm
           path: vm-dep
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Link vm dependency
@@ -47,7 +47,7 @@ jobs:
           go-version: '1.26.8'
       - name: Build
         run: |
-          CGO_ENABLED=1 CGO_CFLAGS="-O -D__BLST_PORTABLE__" GOOS=linux GOARCH=amd64 go build -v -ldflags "-X github.com/luxfi/evm/plugin/evm.Version=${{ github.ref_name }}" -o evm ./plugin
+          CGO_ENABLED=1 CGO_CFLAGS="-O -D__BLST_PORTABLE__" GOOS=linux GOARCH=amd64 go build -v -ldflags "-X lux.network/evm/plugin/evm.Version=${{ github.ref_name }}" -o evm ./plugin
           tar -czf evm-linux-amd64.tar.gz evm
       - name: Upload Release Asset
         uses: actions/upload-release-asset@v1
@@ -67,7 +67,7 @@ jobs:
       - name: Checkout vm dependency
         uses: actions/checkout@v6
         with:
-          repository: luxfi/vm
+          repository: lux.network/vm
           path: vm-dep
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Link vm dependency
@@ -83,7 +83,7 @@ jobs:
           sudo apt-get -y install gcc-aarch64-linux-gnu
       - name: Build
         run: |
-          CC=aarch64-linux-gnu-gcc CGO_ENABLED=1 CGO_CFLAGS="-O -D__BLST_PORTABLE__" GOOS=linux GOARCH=arm64 go build -v -ldflags "-X github.com/luxfi/evm/plugin/evm.Version=${{ github.ref_name }}" -o evm ./plugin
+          CC=aarch64-linux-gnu-gcc CGO_ENABLED=1 CGO_CFLAGS="-O -D__BLST_PORTABLE__" GOOS=linux GOARCH=arm64 go build -v -ldflags "-X lux.network/evm/plugin/evm.Version=${{ github.ref_name }}" -o evm ./plugin
           tar -czf evm-linux-arm64.tar.gz evm
       - name: Upload Release Asset
         uses: actions/upload-release-asset@v1
@@ -103,7 +103,7 @@ jobs:
       - name: Checkout vm dependency
         uses: actions/checkout@v6
         with:
-          repository: luxfi/vm
+          repository: lux.network/vm
           path: vm-dep
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Link vm dependency
@@ -115,7 +115,7 @@ jobs:
           go-version: '1.26.8'
       - name: Build
         run: |
-          CGO_ENABLED=1 CGO_CFLAGS="-O -D__BLST_PORTABLE__" GOOS=darwin GOARCH=amd64 go build -v -ldflags "-X github.com/luxfi/evm/plugin/evm.Version=${{ github.ref_name }}" -o evm ./plugin
+          CGO_ENABLED=1 CGO_CFLAGS="-O -D__BLST_PORTABLE__" GOOS=darwin GOARCH=amd64 go build -v -ldflags "-X lux.network/evm/plugin/evm.Version=${{ github.ref_name }}" -o evm ./plugin
           tar -czf evm-darwin-amd64.tar.gz evm
       - name: Upload Release Asset
         uses: actions/upload-release-asset@v1
@@ -135,7 +135,7 @@ jobs:
       - name: Checkout vm dependency
         uses: actions/checkout@v6
         with:
-          repository: luxfi/vm
+          repository: lux.network/vm
           path: vm-dep
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Link vm dependency
@@ -147,7 +147,7 @@ jobs:
           go-version: '1.26.8'
       - name: Build
         run: |
-          CGO_ENABLED=1 CGO_CFLAGS="-O -D__BLST_PORTABLE__" GOOS=darwin GOARCH=arm64 go build -v -ldflags "-X github.com/luxfi/evm/plugin/evm.Version=${{ github.ref_name }}" -o evm ./plugin
+          CGO_ENABLED=1 CGO_CFLAGS="-O -D__BLST_PORTABLE__" GOOS=darwin GOARCH=arm64 go build -v -ldflags "-X lux.network/evm/plugin/evm.Version=${{ github.ref_name }}" -o evm ./plugin
           tar -czf evm-darwin-arm64.tar.gz evm
       - name: Upload Release Asset
         uses: actions/upload-release-asset@v1

@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/evmgpu/plugin/evm/message"
-	"github.com/luxfi/geth/metrics"
+	"lux.network/evmgpu/plugin/evm/message"
+	"lux.network/geth/metrics"
 )
 
 var (

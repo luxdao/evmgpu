@@ -6,7 +6,7 @@ package extras
 import (
 	"testing"
 
-	"github.com/luxfi/evmgpu/utils"
+	"lux.network/evmgpu/utils"
 	"github.com/stretchr/testify/assert"
 )
 

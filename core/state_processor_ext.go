@@ -8,14 +8,14 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/evmgpu/core/extstate"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/evmgpu/precompile/modules"
-	"github.com/luxfi/evmgpu/stateupgrade"
-	"github.com/luxfi/geth/core/tracing"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/core/extstate"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/evmgpu/precompile/modules"
+	"lux.network/evmgpu/stateupgrade"
+	"lux.network/geth/core/tracing"
+	log "lux.network/log"
 )
 
 // ApplyPrecompileActivations checks if any of the precompiles specified by the chain config are enabled or disabled by the block
@@ -25,7 +25,7 @@ import (
 // Genesis is the transition with no parent, i.e. parentTimestamp == nil. It is not a
 // special case here: IsForkTransition already reads a nil parent as "activate iff the
 // configured timestamp has been reached", so a precompile declared in GenesisPrecompiles
-// at timestamp 0 is configured into the genesis state, exactly as luxfi/evm does it.
+// at timestamp 0 is configured into the genesis state, exactly as lux.network/evm does it.
 // Genesis remains deterministic because it is still a pure function of the chain config,
 // the alloc and the header. Short-circuiting on a nil parent instead would silently drop
 // every genesis precompile from the state root and fork this EVM off the Go line.

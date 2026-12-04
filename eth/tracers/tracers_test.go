@@ -34,16 +34,16 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/plugin/evm/customrawdb"
-	"github.com/luxfi/evmgpu/tests"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/eth/tracers/logger"
+	"lux.network/crypto"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/plugin/evm/customrawdb"
+	"lux.network/evmgpu/tests"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	"lux.network/geth/eth/tracers/logger"
 )
 
 func BenchmarkPrestateTracer(b *testing.B) {

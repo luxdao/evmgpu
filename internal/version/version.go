@@ -34,10 +34,10 @@ import (
 	"runtime/debug"
 	"strings"
 
-	"github.com/luxfi/evmgpu/params"
+	"lux.network/evmgpu/params"
 )
 
-const ourPath = "github.com/luxfi/evmgpu" // Path to our module
+const ourPath = "lux.network/evmgpu" // Path to our module
 
 // These variables are set at build-time by the linker when the build is
 // done by build/ci.go.

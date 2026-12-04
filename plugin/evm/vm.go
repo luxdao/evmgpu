@@ -17,86 +17,86 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/cache/lru"
-	"github.com/luxfi/cache/metercacher"
-	"github.com/luxfi/p2p"
-	"github.com/luxfi/p2p/gossip"
-	luxwarp "github.com/luxfi/warp"
+	"lux.network/cache/lru"
+	"lux.network/cache/metercacher"
+	"lux.network/p2p"
+	"lux.network/p2p/gossip"
+	luxwarp "lux.network/warp"
 
-	// "github.com/luxfi/firewood-go-ethhash/ffi"
-	"github.com/luxfi/metric"
+	// "lux.network/firewood-go-ethhash/ffi"
+	"lux.network/metric"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/consensus/dummy"
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/core/txpool"
-	"github.com/luxfi/evmgpu/eth"
-	"github.com/luxfi/evmgpu/eth/ethconfig"
-	evmmetrics "github.com/luxfi/evmgpu/metrics/gatherer"
-	"github.com/luxfi/evmgpu/miner"
-	"github.com/luxfi/evmgpu/network"
-	"github.com/luxfi/evmgpu/node"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/plugin/evm/config"
-	gossipHandler "github.com/luxfi/evmgpu/plugin/evm/gossip"
-	"github.com/luxfi/evmgpu/plugin/evm/message"
-	"github.com/luxfi/evmgpu/plugin/evm/validators"
-	"github.com/luxfi/evmgpu/plugin/evm/validators/interfaces"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/metrics"
-	"github.com/luxfi/geth/triedb"
-	"github.com/luxfi/geth/triedb/hashdb"
+	"lux.network/constants"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/consensus/dummy"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/core/txpool"
+	"lux.network/evmgpu/eth"
+	"lux.network/evmgpu/eth/ethconfig"
+	evmmetrics "lux.network/evmgpu/metrics/gatherer"
+	"lux.network/evmgpu/miner"
+	"lux.network/evmgpu/network"
+	"lux.network/evmgpu/node"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/plugin/evm/config"
+	gossipHandler "lux.network/evmgpu/plugin/evm/gossip"
+	"lux.network/evmgpu/plugin/evm/message"
+	"lux.network/evmgpu/plugin/evm/validators"
+	"lux.network/evmgpu/plugin/evm/validators/interfaces"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/metrics"
+	"lux.network/geth/triedb"
+	"lux.network/geth/triedb/hashdb"
 
-	warpcontract "github.com/luxfi/evmgpu/precompile/contracts/warp"
-	"github.com/luxfi/evmgpu/precompile/modules"
-	"github.com/luxfi/evmgpu/rpc"
-	statesyncclient "github.com/luxfi/evmgpu/sync/client"
-	"github.com/luxfi/evmgpu/sync/client/stats"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/evmgpu/warp"
-	warptypes "github.com/luxfi/warp"
+	warpcontract "lux.network/evmgpu/precompile/contracts/warp"
+	"lux.network/evmgpu/precompile/modules"
+	"lux.network/evmgpu/rpc"
+	statesyncclient "lux.network/evmgpu/sync/client"
+	"lux.network/evmgpu/sync/client/stats"
+	"lux.network/evmgpu/utils"
+	"lux.network/evmgpu/warp"
+	warptypes "lux.network/warp"
 
-	"github.com/luxfi/evmgpu/plugin/evm/customtypes"
-	customheader "github.com/luxfi/evmgpu/plugin/evm/header"
+	"lux.network/evmgpu/plugin/evm/customtypes"
+	customheader "lux.network/evmgpu/plugin/evm/header"
 
 	// Force-load tracer engine to trigger registration
 	//
 	// We must import this package (not referenced elsewhere) so that the native "callTracer"
 	// is added to a map of client-accessible tracers. In geth, this is done
 	// inside of cmd/geth.
-	_ "github.com/luxfi/geth/eth/tracers/js"
-	_ "github.com/luxfi/geth/eth/tracers/native"
+	_ "lux.network/geth/eth/tracers/js"
+	_ "lux.network/geth/eth/tracers/native"
 
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/precompile/precompileconfig"
 	// Force-load precompiles to trigger registration
-	_ "github.com/luxfi/evmgpu/precompile/registry"
+	_ "lux.network/evmgpu/precompile/registry"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/rlp"
-	log "github.com/luxfi/log"
+	"lux.network/geth/common"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/rlp"
+	log "lux.network/log"
 
 	luxRPC "github.com/gorilla/rpc/v2"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	consensusmockable "github.com/luxfi/consensus/utils/timer/mockable"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/filesystem/perms"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric/profiler"
-	"github.com/luxfi/runtime"
-	nodemockable "github.com/luxfi/timer/mockable"
-	"github.com/luxfi/upgrade"
-	p2pversion "github.com/luxfi/version"
-	nodeblock "github.com/luxfi/vm/chain"
-	nodeChain "github.com/luxfi/vm/components/chain"
+	"lux.network/consensus/engine/chain/block"
+	consensusmockable "lux.network/consensus/utils/timer/mockable"
+	"lux.network/database/versiondb"
+	"lux.network/filesystem/perms"
+	"lux.network/ids"
+	"lux.network/metric/profiler"
+	"lux.network/runtime"
+	nodemockable "lux.network/timer/mockable"
+	"lux.network/upgrade"
+	p2pversion "lux.network/version"
+	nodeblock "lux.network/vm/chain"
+	nodeChain "lux.network/vm/components/chain"
 
-	"github.com/luxfi/database"
-	luxJSON "github.com/luxfi/evmgpu/utils/json"
-	luxUtil "github.com/luxfi/util"
+	"lux.network/database"
+	luxJSON "lux.network/evmgpu/utils/json"
+	luxUtil "lux.network/util"
 )
 
 var (
@@ -186,7 +186,7 @@ var legacyApiNames = map[string]string{
 
 // Note: AppSender is now an alias for p2p.Sender, so no wrapper is needed.
 // The node passes a p2p.Sender directly via RPC.
-// warp.Signer is used directly from luxfi/warp - no adapters needed.
+// warp.Signer is used directly from lux.network/warp - no adapters needed.
 
 type VM struct {
 	ctx     context.Context  // stdlib context for cancellation
@@ -1822,7 +1822,7 @@ func (vm *VM) Connected(ctx context.Context, nodeID ids.NodeID, ver *nodeblock.V
 	vm.vmLock.Lock()
 	defer vm.vmLock.Unlock()
 
-	// Convert VersionInfo to the network's expected version type (p2p.Network uses github.com/luxfi/version)
+	// Convert VersionInfo to the network's expected version type (p2p.Network uses lux.network/version)
 	// VersionInfo is an alias for version.Application, so ver already has Name, Major, Minor, Patch fields
 	var nodeVersion *p2pversion.Application
 	if ver != nil {

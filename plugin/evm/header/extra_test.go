@@ -7,11 +7,11 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/plugin/evm/customtypes"
-	"github.com/luxfi/evmgpu/plugin/evm/upgrade/feewindow"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/plugin/evm/customtypes"
+	"lux.network/evmgpu/plugin/evm/upgrade/feewindow"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/core/types"
 	"github.com/stretchr/testify/require"
 )
 

@@ -9,9 +9,9 @@ import (
 	"encoding/binary"
 	"fmt"
 
-	"github.com/luxfi/consensus/core/choices"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/ids"
+	"lux.network/consensus/core/choices"
+	"lux.network/geth/core/types"
+	"lux.network/ids"
 )
 
 // EVMVertex is a DAG vertex that carries EVM transactions along with their

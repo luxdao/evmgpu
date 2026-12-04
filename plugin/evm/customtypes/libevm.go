@@ -6,8 +6,8 @@ package customtypes
 import (
 	"io"
 
-	ethtypes "github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
+	ethtypes "lux.network/geth/core/types"
+	"lux.network/geth/rlp"
 )
 
 // TODO: RegisterExtras not available in current geth version

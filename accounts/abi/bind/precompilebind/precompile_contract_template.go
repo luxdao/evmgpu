@@ -3,7 +3,7 @@
 
 package precompilebind
 
-import "github.com/luxfi/evmgpu/accounts/abi/bind"
+import "lux.network/evmgpu/accounts/abi/bind"
 
 // tmplPrecompileData is the data structure required to fill the binding template.
 type tmplPrecompileData struct {
@@ -33,16 +33,16 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/evmgpu/accounts/abi"
+	"lux.network/evmgpu/accounts/abi"
 	{{- if .Contract.AllowList}}
-	"github.com/luxfi/evmgpu/precompile/allowlist"
+	"lux.network/evmgpu/precompile/allowlist"
 	{{- end}}
-	"github.com/luxfi/evmgpu/precompile/contract"
+	"lux.network/evmgpu/precompile/contract"
 
 	_ "embed"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/geth/common"
+	"lux.network/geth/core/vm"
 )
 {{$contract := .Contract}}
 const (

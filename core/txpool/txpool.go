@@ -34,13 +34,13 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/event"
-	log "github.com/luxfi/log"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/event"
+	log "lux.network/log"
 
-	// "github.com/luxfi/metric" // TODO: Add metrics support
-	"github.com/luxfi/evmgpu/core"
+	// "lux.network/metric" // TODO: Add metrics support
+	"lux.network/evmgpu/core"
 )
 
 var (
@@ -157,7 +157,7 @@ func (p *TxPool) reserver(id int, subpool SubPool) AddressReserver {
 				return ErrAlreadyReserved
 			}
 			p.reservations[addr] = subpool
-			// TODO: Add metrics support for luxfi/metric
+			// TODO: Add metrics support for lux.network/metric
 			// if metrics.Enabled {
 			// 	m := fmt.Sprintf("%s/%d", reservationsGaugeName, id)
 			// 	metrics.GetOrRegisterGauge(m, nil).Inc(1)
@@ -175,7 +175,7 @@ func (p *TxPool) reserver(id int, subpool SubPool) AddressReserver {
 			return errors.New("address not owned")
 		}
 		delete(p.reservations, addr)
-		// TODO: Add metrics support for luxfi/metric
+		// TODO: Add metrics support for lux.network/metric
 		// if metrics.Enabled {
 		// 	m := fmt.Sprintf("%s/%d", reservationsGaugeName, id)
 		// 	metrics.GetOrRegisterGauge(m, nil).Dec(1)

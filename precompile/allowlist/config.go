@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/geth/common"
 )
 
 var ErrCannotAddManagersBeforeDurango = fmt.Errorf("cannot add managers before Durango")

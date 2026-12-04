@@ -11,13 +11,13 @@ import (
 	"os"
 	"strings"
 
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric/profiler"
+	"lux.network/evmgpu/core"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
+	"lux.network/ids"
+	log "lux.network/log"
+	"lux.network/metric/profiler"
 )
 
 // AdminAPI provides admin-level RPC methods using geth's RPC server

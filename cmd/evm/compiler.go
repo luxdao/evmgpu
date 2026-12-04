@@ -32,7 +32,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/evmgpu/cmd/evm/internal/compiler"
+	"lux.network/evmgpu/cmd/evm/internal/compiler"
 
 	"github.com/urfave/cli/v2"
 )

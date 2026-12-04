@@ -6,11 +6,11 @@ package uptime
 import (
 	"errors"
 
-	"github.com/luxfi/evmgpu/plugin/evm/validators/uptime/interfaces"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/plugin/evm/validators/uptime/interfaces"
+	log "lux.network/log"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
+	"lux.network/ids"
+	"lux.network/math/set"
 )
 
 var errPausedDisconnect = errors.New("paused node cannot be disconnected")

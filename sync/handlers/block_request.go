@@ -8,13 +8,13 @@ import (
 	"context"
 	"time"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
+	"lux.network/constants"
+	"lux.network/ids"
 
-	"github.com/luxfi/evmgpu/plugin/evm/message"
-	"github.com/luxfi/evmgpu/sync/handlers/stats"
-	"github.com/luxfi/geth/common"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/plugin/evm/message"
+	"lux.network/evmgpu/sync/handlers/stats"
+	"lux.network/geth/common"
+	log "lux.network/log"
 )
 
 const (

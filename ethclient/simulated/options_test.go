@@ -33,10 +33,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/evmgpu/core"
-	ethereum "github.com/luxfi/geth"
-	"github.com/luxfi/geth/core/types"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/evmgpu/core"
+	ethereum "lux.network/geth"
+	"lux.network/geth/core/types"
+	ethparams "lux.network/geth/params"
 )
 
 // Tests that the simulator starts with the initial gas limit in the genesis block,

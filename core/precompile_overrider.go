@@ -8,16 +8,16 @@ import (
 	"math/big"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/evmgpu/precompile/modules"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	gethparams "github.com/luxfi/geth/params"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/evmgpu/precompile/modules"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/geth/common"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	gethparams "lux.network/geth/params"
 )
 
 func init() {

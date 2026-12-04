@@ -7,9 +7,9 @@ import (
 	"errors"
 	"math/big"
 
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/geth/core/types"
 )
 
 var errEstimateBaseFeeWithoutActivation = errors.New("cannot estimate base fee for chain without activation scheduled")

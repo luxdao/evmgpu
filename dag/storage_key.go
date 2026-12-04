@@ -17,7 +17,7 @@ package dag
 import (
 	"math/bits"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 )
 
 const (

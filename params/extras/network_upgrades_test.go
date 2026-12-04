@@ -6,9 +6,9 @@ package extras
 import (
 	"testing"
 
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/upgrade"
-	"github.com/luxfi/upgrade/upgradetest"
+	"lux.network/evmgpu/utils"
+	"lux.network/upgrade"
+	"lux.network/upgrade/upgradetest"
 	"github.com/stretchr/testify/require"
 )
 

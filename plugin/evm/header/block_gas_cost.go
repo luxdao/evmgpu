@@ -7,12 +7,12 @@ import (
 	"errors"
 	"math/big"
 
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/plugin/evm/blockgascost"
-	"github.com/luxfi/evmgpu/plugin/evm/customtypes"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/plugin/evm/blockgascost"
+	"lux.network/evmgpu/plugin/evm/customtypes"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 var (

@@ -7,10 +7,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/evmgpu/precompile/contracts/deployerallowlist"
-	"github.com/luxfi/evmgpu/precompile/contracts/txallowlist"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/precompile/contracts/deployerallowlist"
+	"lux.network/evmgpu/precompile/contracts/txallowlist"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
 	"github.com/stretchr/testify/require"
 )
 

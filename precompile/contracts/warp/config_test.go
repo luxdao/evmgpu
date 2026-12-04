@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/evmgpu/precompile/precompiletest"
-	"github.com/luxfi/evmgpu/utils"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/precompile/precompiletest"
+	"lux.network/evmgpu/utils"
 	"go.uber.org/mock/gomock"
 )
 

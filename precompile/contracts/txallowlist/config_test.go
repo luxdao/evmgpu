@@ -6,11 +6,11 @@ package txallowlist
 import (
 	"testing"
 
-	"github.com/luxfi/evmgpu/precompile/allowlist/allowlisttest"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/evmgpu/precompile/precompiletest"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/precompile/allowlist/allowlisttest"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/precompile/precompiletest"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
 	"go.uber.org/mock/gomock"
 )
 

@@ -9,10 +9,10 @@ import (
 
 	"golang.org/x/exp/slog"
 
-	"github.com/luxfi/evmgpu/api"
-	"github.com/luxfi/evmgpu/plugin/evm/config"
-	"github.com/luxfi/evmgpu/utils/rpc"
-	"github.com/luxfi/ids"
+	"lux.network/evmgpu/api"
+	"lux.network/evmgpu/plugin/evm/config"
+	"lux.network/evmgpu/utils/rpc"
+	"lux.network/ids"
 )
 
 // Interface compliance

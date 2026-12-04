@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/geth/common"
 	"github.com/stretchr/testify/require"
 )
 

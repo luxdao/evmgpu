@@ -6,7 +6,7 @@ package parallel
 import (
 	"testing"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 )
 
 // TestMvMemoryFullKeyPreventsHashCollision verifies that MvMemory uses the

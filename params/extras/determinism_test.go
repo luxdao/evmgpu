@@ -7,8 +7,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/luxfi/evmgpu/precompile/modules"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/precompile/modules"
+	"lux.network/geth/common"
 	"github.com/stretchr/testify/require"
 )
 

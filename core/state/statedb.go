@@ -29,11 +29,11 @@
 package state
 
 import (
-	"github.com/luxfi/evmgpu/core/state/snapshot"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
-	ethstate "github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/tracing"
+	"lux.network/evmgpu/core/state/snapshot"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
+	ethstate "lux.network/geth/core/state"
+	"lux.network/geth/core/tracing"
 )
 
 // StateDB structs within the ethereum protocol are used to store anything

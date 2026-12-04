@@ -6,7 +6,7 @@ package txallowlist
 import (
 	"testing"
 
-	"github.com/luxfi/evmgpu/precompile/allowlist/allowlisttest"
+	"lux.network/evmgpu/precompile/allowlist/allowlisttest"
 )
 
 func TestTxAllowListRun(t *testing.T) {

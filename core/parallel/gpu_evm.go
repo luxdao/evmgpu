@@ -31,9 +31,9 @@ import (
 	"fmt"
 	"unsafe"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/log"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/log"
 )
 
 // GPUEVMDispatcher dispatches GPU-eligible transactions to the C++

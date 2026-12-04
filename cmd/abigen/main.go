@@ -35,11 +35,11 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/accounts/abi/bind"
-	"github.com/luxfi/evmgpu/cmd/utils"
-	"github.com/luxfi/evmgpu/internal/flags"
-	"github.com/luxfi/geth/common/compiler"
+	"lux.network/crypto"
+	"lux.network/evmgpu/accounts/abi/bind"
+	"lux.network/evmgpu/cmd/utils"
+	"lux.network/evmgpu/internal/flags"
+	"lux.network/geth/common/compiler"
 	"github.com/urfave/cli/v2"
 )
 

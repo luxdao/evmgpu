@@ -4,10 +4,10 @@
 package feemanager
 
 import (
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/precompile/allowlist"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/precompile/allowlist"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/geth/common"
 )
 
 var _ precompileconfig.Config = (*Config)(nil)

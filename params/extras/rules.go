@@ -4,8 +4,8 @@
 package extras
 
 import (
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/geth/common"
 )
 
 type Rules struct {

@@ -34,12 +34,12 @@ import (
 	"testing"
 	"time"
 
-	luxcrypto "github.com/luxfi/crypto"
-	"github.com/luxfi/evmgpu/accounts/abi/bind"
-	"github.com/luxfi/evmgpu/ethclient/simulated"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	luxcrypto "lux.network/crypto"
+	"lux.network/evmgpu/accounts/abi/bind"
+	"lux.network/evmgpu/ethclient/simulated"
+	"lux.network/evmgpu/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 var testKey, _ = luxcrypto.HexToECDSA("b71c71a67e1177ad4e901695e1b4b9ee17ae16c6668d313eac2f96dbcda3f291")

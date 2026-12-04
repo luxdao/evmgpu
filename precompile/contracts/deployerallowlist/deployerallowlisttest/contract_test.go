@@ -6,8 +6,8 @@ package deployerallowlisttest
 import (
 	"testing"
 
-	"github.com/luxfi/evmgpu/precompile/allowlist/allowlisttest"
-	"github.com/luxfi/evmgpu/precompile/contracts/deployerallowlist"
+	"lux.network/evmgpu/precompile/allowlist/allowlisttest"
+	"lux.network/evmgpu/precompile/contracts/deployerallowlist"
 )
 
 func TestContractDeployerAllowListRun(t *testing.T) {

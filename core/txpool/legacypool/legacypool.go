@@ -38,23 +38,23 @@ import (
 	"time"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/core/txpool"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/plugin/evm/header"
-	"github.com/luxfi/evmgpu/precompile/contracts/feemanager"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/prque"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/event"
-	"github.com/luxfi/geth/metrics"
-	log "github.com/luxfi/log"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/core/txpool"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/plugin/evm/header"
+	"lux.network/evmgpu/precompile/contracts/feemanager"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
+	"lux.network/geth/common/prque"
+	"lux.network/geth/core/types"
+	"lux.network/geth/event"
+	"lux.network/geth/metrics"
+	log "lux.network/log"
 
 	// Force geth metrics of the same name to be registered first.
-	_ "github.com/luxfi/geth/core/txpool/legacypool"
+	_ "lux.network/geth/core/txpool/legacypool"
 )
 
 const (

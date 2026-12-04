@@ -31,8 +31,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/luxfi/evmgpu/tests"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/evmgpu/tests"
+	"lux.network/geth/core/vm"
 	"github.com/urfave/cli/v2"
 )
 

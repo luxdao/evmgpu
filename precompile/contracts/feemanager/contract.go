@@ -9,13 +9,13 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/evmgpu/accounts/abi"
-	"github.com/luxfi/evmgpu/commontype"
-	"github.com/luxfi/evmgpu/precompile/allowlist"
-	"github.com/luxfi/evmgpu/precompile/contract"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/evmgpu/accounts/abi"
+	"lux.network/evmgpu/commontype"
+	"lux.network/evmgpu/precompile/allowlist"
+	"lux.network/evmgpu/precompile/contract"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
 )
 
 const (

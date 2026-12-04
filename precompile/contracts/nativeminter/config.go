@@ -7,11 +7,11 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/evmgpu/precompile/allowlist"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/math"
+	"lux.network/evmgpu/precompile/allowlist"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/utils"
+	"lux.network/geth/common"
+	"lux.network/math"
 )
 
 var _ precompileconfig.Config = (*Config)(nil)

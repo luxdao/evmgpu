@@ -8,7 +8,7 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/evmgpu/commontype"
+	"lux.network/evmgpu/commontype"
 	"github.com/stretchr/testify/require"
 )
 

@@ -6,9 +6,9 @@ package main
 import (
 	"fmt"
 
-	"github.com/luxfi/evmgpu/plugin/evm"
-	"github.com/luxfi/evmgpu/plugin/runner"
-	"github.com/luxfi/version"
+	"lux.network/evmgpu/plugin/evm"
+	"lux.network/evmgpu/plugin/runner"
+	"lux.network/version"
 )
 
 func main() {

@@ -31,12 +31,12 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/evmgpu/consensus"
-	"github.com/luxfi/evmgpu/core/state"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/geth/core/types"
-	ethparams "github.com/luxfi/geth/params"
-	"github.com/luxfi/geth/trie"
+	"lux.network/evmgpu/consensus"
+	"lux.network/evmgpu/core/state"
+	"lux.network/evmgpu/params"
+	"lux.network/geth/core/types"
+	ethparams "lux.network/geth/params"
+	"lux.network/geth/trie"
 )
 
 // BlockValidator is responsible for validating block headers, uncles and

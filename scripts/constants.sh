@@ -12,12 +12,12 @@ DEFAULT_VM_NAME="evm"
 DEFAULT_VM_ID="srEXiWaHuhNyGwPUi444Tu47ZEDwxTWrbQiuD7FmgSAQ6X7Dy"
 
 # Lux docker hub
-# luxfi/node - defaults to local as to avoid unintentional pushes
-# You should probably set it - export IMAGE_NAME='luxfi/evm'
+# lux.network/node - defaults to local as to avoid unintentional pushes
+# You should probably set it - export IMAGE_NAME='lux.network/evm'
 IMAGE_NAME=${IMAGE_NAME:-"evm_luxd"}
 
 # Shared between ./scripts/build_docker_image.sh and ./scripts/tests.build_docker_image.sh
-LUXD_IMAGE_NAME="${LUXD_IMAGE_NAME:-luxfi/node}"
+LUXD_IMAGE_NAME="${LUXD_IMAGE_NAME:-lux.network/node}"
 
 # if this isn't a git repository (say building from a release), don't set our git constants.
 if [ ! -d .git ]; then
@@ -37,7 +37,7 @@ fi
 # Don't export them as they're used in the context of other calls
 if [[ -z ${LUX_VERSION:-} ]]; then
   # Get module details from go.mod - try node first, then luxd
-  MODULE_DETAILS="$(go list -m "github.com/luxfi/node" 2>/dev/null || go list -m "github.com/luxfi/luxd" 2>/dev/null || echo "")"
+  MODULE_DETAILS="$(go list -m "lux.network/node" 2>/dev/null || go list -m "lux.network/luxd" 2>/dev/null || echo "")"
 
   LUX_VERSION="$(echo "${MODULE_DETAILS}" | awk '{print $2}')"
 

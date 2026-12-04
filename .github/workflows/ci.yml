@@ -8,8 +8,8 @@ on:
 
 env:
   GO_VERSION: '1.26.8'
-  GOPRIVATE: github.com/luxfi/*
-  GONOSUMDB: github.com/luxfi/*
+  GOPRIVATE: lux.network/*
+  GONOSUMDB: lux.network/*
 
 jobs:
   lint:
@@ -21,7 +21,7 @@ jobs:
     - name: Checkout vm dependency
       uses: actions/checkout@v6
       with:
-        repository: luxfi/vm
+        repository: lux.network/vm
         path: vm-dep
         token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -79,7 +79,7 @@ jobs:
     - name: Checkout vm dependency
       uses: actions/checkout@v6
       with:
-        repository: luxfi/vm
+        repository: lux.network/vm
         path: vm-dep
         token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -125,7 +125,7 @@ jobs:
     - name: Checkout vm dependency
       uses: actions/checkout@v6
       with:
-        repository: luxfi/vm
+        repository: lux.network/vm
         path: vm-dep
         token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -171,7 +171,7 @@ jobs:
     - name: Checkout vm dependency
       uses: actions/checkout@v6
       with:
-        repository: luxfi/vm
+        repository: lux.network/vm
         path: vm-dep
         token: ${{ secrets.GITHUB_TOKEN }}
 

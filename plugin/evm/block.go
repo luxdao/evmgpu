@@ -10,21 +10,21 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/geth/rlp"
-	log "github.com/luxfi/log"
+	"lux.network/geth/rlp"
+	log "lux.network/log"
 
-	"github.com/luxfi/evmgpu/core"
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/params/extras"
-	"github.com/luxfi/evmgpu/plugin/evm/header"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/evmgpu/predicate"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/core"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/params/extras"
+	"lux.network/evmgpu/plugin/evm/header"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/evmgpu/predicate"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
 
-	"github.com/luxfi/consensus/core/choices"
-	"github.com/luxfi/ids"
-	block "github.com/luxfi/vm/chain"
+	"lux.network/consensus/core/choices"
+	"lux.network/ids"
+	block "lux.network/vm/chain"
 )
 
 var (

@@ -8,10 +8,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/evmgpu/utils"
-	"github.com/luxfi/evmgpu/utils/utilstest"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/math"
+	"lux.network/evmgpu/utils"
+	"lux.network/evmgpu/utils/utilstest"
+	"lux.network/geth/common"
+	"lux.network/math"
 	"github.com/stretchr/testify/require"
 )
 

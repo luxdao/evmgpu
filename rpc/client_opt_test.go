@@ -17,7 +17,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/luxfi/evmgpu/rpc"
+	"lux.network/evmgpu/rpc"
 )
 
 // This example configures a HTTP-based RPC client with two options - one setting the

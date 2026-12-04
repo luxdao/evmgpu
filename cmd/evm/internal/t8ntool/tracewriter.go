@@ -33,9 +33,9 @@ import (
 	"log"
 	"reflect"
 
-	"github.com/luxfi/evmgpu/eth/tracers"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/evmgpu/eth/tracers"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
 )
 
 // traceWriter wraps a tracer with file writing capabilities.

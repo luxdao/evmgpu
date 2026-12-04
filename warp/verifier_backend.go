@@ -8,13 +8,13 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/evmgpu/warp/messages"
+	"lux.network/evmgpu/warp/messages"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/warp"
-	"github.com/luxfi/warp/payload"
+	"lux.network/crypto"
+	"lux.network/database"
+	"lux.network/ids"
+	"lux.network/warp"
+	"lux.network/warp/payload"
 )
 
 const (

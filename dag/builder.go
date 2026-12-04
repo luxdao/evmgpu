@@ -7,10 +7,10 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/ids"
+	log "lux.network/log"
 )
 
 // Builder constructs EVM DAG vertices from mempool transactions.

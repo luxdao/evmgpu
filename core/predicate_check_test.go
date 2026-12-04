@@ -6,11 +6,11 @@ package core
 import (
 	"testing"
 
-	"github.com/luxfi/evmgpu/params"
-	"github.com/luxfi/evmgpu/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/vm/chain"
+	"lux.network/evmgpu/params"
+	"lux.network/evmgpu/precompile/precompileconfig"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/vm/chain"
 	"github.com/stretchr/testify/require"
 )
 
