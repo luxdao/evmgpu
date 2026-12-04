@@ -21,9 +21,9 @@ jobs:
     name: Lint
     runs-on: linux-amd64
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Checkout vm dependency
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: lux.network/vm
           path: vm-dep
@@ -65,9 +65,9 @@ jobs:
       matrix:
         os: [macos-latest, ubuntu-22.04, ubuntu-latest, windows-latest]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Checkout vm dependency
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: lux.network/vm
           path: vm-dep
@@ -128,7 +128,7 @@ jobs:
     runs-on: linux-amd64
     steps:
       - name: Git checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Set up Go
@@ -172,7 +172,7 @@ jobs:
     runs-on: linux-amd64
     steps:
       - name: Git checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Set up Go
@@ -216,7 +216,7 @@ jobs:
     runs-on: linux-amd64
     steps:
       - name: Git checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Set up Go
@@ -245,7 +245,7 @@ jobs:
     if: ${{ false }}  # Disabled: requires node docker image
     runs-on: linux-amd64
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Install qemu (required for cross-platform builds)
         run: |
           sudo apt update
