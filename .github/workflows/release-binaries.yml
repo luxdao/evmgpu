@@ -31,9 +31,9 @@ jobs:
     needs: create-release
     runs-on: linux-amd64
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Checkout vm dependency
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: lux.network/vm
           path: vm-dep
@@ -63,9 +63,9 @@ jobs:
     needs: create-release
     runs-on: linux-amd64
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Checkout vm dependency
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: lux.network/vm
           path: vm-dep
@@ -99,9 +99,9 @@ jobs:
     needs: create-release
     runs-on: macos-13
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Checkout vm dependency
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: lux.network/vm
           path: vm-dep
@@ -131,9 +131,9 @@ jobs:
     needs: create-release
     runs-on: macos-14
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Checkout vm dependency
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: lux.network/vm
           path: vm-dep
